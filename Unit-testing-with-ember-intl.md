@@ -1,3 +1,5 @@
+Unlike integration tests, dependencies are not registered on the container by default.  For this reason, we need to bring in all the deps we need via `needs`.
+
 ```js
 import hbs from 'htmlbars-inline-precompile'; // optional
 import { moduleForComponent, test } from 'ember-qunit';
@@ -6,15 +8,15 @@ import initializer from '../../initializers/ember-intl';
 moduleForComponent('x-product', 'XProductComponent', {
 	unit: true,
 	needs: [
-		'service:intl',
-		'ember-intl@adapter:-intl-adapter',
-		'ember-intl@formatter:format-message',
-		'ember-intl@formatter:format-html-message',
-		'ember-intl@formatter:format-date',
-		'ember-intl@formatter:format-time',
-		'ember-intl@formatter:format-number',
-		'ember-intl@formatter:format-relative',
-		'helper:intl-get'
+		'service:intl', // required
+		'ember-intl@adapter:-intl-adapter', // required with format-message
+		'ember-intl@formatter:format-message', // optional
+		'ember-intl@formatter:format-html-message', // optional
+		'ember-intl@formatter:format-date', // optional
+		'ember-intl@formatter:format-time', // optional
+		'ember-intl@formatter:format-number', // optional
+		'ember-intl@formatter:format-relative', // optional
+		'helper:intl-get' // optional
 	],
 	setup() {
 		const intl = this.container.lookup('service:intl');
