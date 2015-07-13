@@ -26,7 +26,7 @@ moduleForComponent('x-product', 'XProductComponent', {
 test('it renders', function(assert) {
 	assert.expect(2);
 
-  const component = this.subject({
+	const component = this.subject({
 		price: 1000,
 		deadline: new Date()
 	});
