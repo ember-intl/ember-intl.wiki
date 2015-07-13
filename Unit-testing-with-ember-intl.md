@@ -1,7 +1,6 @@
 Unlike integration tests, dependencies are not registered on the container by default.  For this reason, we need to bring in all the deps we need via `needs`.
 
 ```js
-import hbs from 'htmlbars-inline-precompile';
 import { moduleForComponent, test } from 'ember-qunit';
 import initializer from '../../initializers/ember-intl';
 
