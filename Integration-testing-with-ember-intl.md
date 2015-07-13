@@ -3,6 +3,7 @@ Like unit tests, integration tests do not invoke the initializers.  This is why 
 Unlike unit tests, can omit the `needs` to make deps available.  For this reason, integration tests are the recommended method for testing with ember-intl.  That said, ember-intl is capable of being unit testable.
 
 ```js
+// `htmlbars-inline-precompile` is optional
 import hbs from 'htmlbars-inline-precompile';
 import { moduleForComponent, test } from 'ember-qunit';
 import initializer from '../../initializers/ember-intl';
