@@ -18,8 +18,8 @@ moduleForComponent('x-product', 'XProductComponent', {
 	],
 	setup() {
 		const intl = this.container.lookup('service:intl');
-    initializer.initialize(this.container);
-    intl.set('locale', 'en-us');
+		initializer.initialize(this.container);
+		intl.set('locale', 'en-us');
 	}
 });
 
