@@ -10,6 +10,7 @@ import initializer from '../../initializers/ember-intl';
 moduleForComponent('x-product', 'XProductComponent', {
 	integration: true,
 	setup() {
+		// manually invoke the ember-intl initializer
 		initializer.initialize(this.container);
 		const intl = this.container.lookup('service:intl');
 		intl.set('locale', 'en-us');
