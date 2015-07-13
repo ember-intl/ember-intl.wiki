@@ -1,4 +1,4 @@
-Like unit tests, integration tests do not invoke the initializers.  This is why we need to implement a setup hook to manually invoke the initializer for ember-intl.  
+Like unit tests, integration tests do not invoke the initializers.  This is why we need to implement a setup hook to manually invoke the initializer for ember-intl.  The initializer's role is to register all of the helpers (format-message, format-time, etc.) 
 
 Unlike unit tests, can omit the `needs` to make deps available.  For this reason, integration tests are the recommended method for testing with ember-intl.  That said, ember-intl is capable of being unit testable.
 
