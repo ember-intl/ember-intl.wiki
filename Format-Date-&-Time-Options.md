@@ -1,4 +1,4 @@
-# Format Date Options
+# Format Date & Time Options
 
 `localeMatcher`
 > The locale matching algorithm to use. Possible values are "lookup" and "best fit"; the default is "best fit". For information about this option, see the Intl page.
