@@ -65,19 +65,11 @@ moduleForComponent('x-product', 'XProductComponent', {
 		'ember-intl@formatter:format-time', // optional
 		'ember-intl@formatter:format-number', // optional
 		'ember-intl@formatter:format-relative', // optional
-		'helper:intl-get', // optional
-
-		// For Ember >= 1.13.0 only
-		'helper:format-message', // optional
-		'helper:format-html-message', // optional
-		'helper:format-date', // optional
-		'helper:format-time', // optional
-		'helper:format-relative', // optional
-		'helper:format-number' // optional
+		'helper:intl-get' // optional
 	],
 	setup() {
-		const intl = this.container.lookup('service:intl');
 		initializer.initialize(this.container);
+		const intl = this.container.lookup('service:intl');
 		intl.set('locale', 'en-us');
 	}
 });
