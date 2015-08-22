@@ -1,5 +1,6 @@
-Ember Intl automatically pushes the Intl.js polyfill to your `/assets` folder.  Using the polyfill is not required if targeting a modern set of browsers which natively implement the Intl API.
+Ember Intl automatically pushes the [Intl.js polyfill][] to your `/assets` folder.  Using the polyfill is not required if targeting a modern set of browsers which natively implement the Intl API.
 
+[Intl.js polyfill]: https://github.com/andyearnshaw/Intl.js/
 ## Loading files from assets
 
 Add the following tags to your index.html, or any mechanism in which you serve your your application payload.  Note: these script tags should be set above the application's script tag.
