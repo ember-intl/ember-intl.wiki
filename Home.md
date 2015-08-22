@@ -1,1 +1,1 @@
-Welcome to the ember-intl wiki!
+This library provides Ember Handlebar helpers and a localization service. The service, and helpers, provide a way to format dates, numbers, strings messages, including pluralization.
