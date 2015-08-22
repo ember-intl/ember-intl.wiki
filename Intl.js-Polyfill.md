@@ -75,7 +75,7 @@ When specifying the `features` to use thru the polyfill service, you have to spe
 <script src="https://cdn.polyfill.io/v1/polyfill.min.js?features=Intl.~locale.en-US,Intl.~locale.fr-FR,Intl.~locale.es-ES"></script>
 ```
 
-_note: the example above will load the polyfill with two locale data set, `fr` and `pt`._
+_note: the example above will load the polyfill with two locale data set, `fr-FR`, `en-US`, and `es-ES`._
 
 This is by far the best option to use the Intl polyfill since it will only load the polyfill code and the corresponding locale data when it is really needed (e.g.: safari will get the code and patch the runtime while chrome will get an empty script tag).
 
