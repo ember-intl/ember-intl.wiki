@@ -1,5 +1,3 @@
-# Polyfill
-
 Ember Intl automatically pushes the Intl.js polyfill to your `/assets` folder.  Using the polyfill is not required if targeting a modern set of browsers which natively implement the Intl API.
 
 ## Loading files from assets
