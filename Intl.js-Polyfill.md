@@ -1,17 +1,23 @@
-## Polyfill
+# Polyfill
 
-Ember Intl automatically pushes the Intl.js polyfill to your assets folder.  This however is fully configurable.  From disabling entirely for the cases where applications only target modern Chrome and Firefox versions to cherry-picking locales (though, not usually necessary).
- 
-### Disabling
-```js
-// config/environment.js
-module.exports = function() {
-  return {
-    intl: {
-      disablePolyfill: true
-    }
-  };
-};
+Ember Intl automatically pushes the Intl.js polyfill to your `/assets` folder.  Using the polyfill is not required if targeting a modern set of browsers which natively implement the Intl API.
+
+## Loading files from assets
+
+Add the following tags to your index.html, or any mechanism in which you serve your your application payload.  Note: these script tags should be set above the application's script tag.
+
+```html
+<script src="assets/intl/intl.min.js"></script>
+<script src="assets/intl/locales/en-us.js"></script>
+<script src="assets/intl/locales/fr-fr.js"></script>
+<script src="assets/intl/locales/es-es.js"></script>
+<!--
+You can view the full list of CLDR locales which can be accessed from the `/assets/intl` folder
+of your application.  The CLDRs are automatically placed there at build time.  Typically this folder
+on your filesystem is ``<project>/dist/assets/intl`
+
+Full list: https://github.com/yahoo/formatjs-extract-cldr-data/tree/master/data/main
+-->
 ```
 
 ### Cherry pick CLDR modules
@@ -39,6 +45,18 @@ var app = new EmberApp({
     intl: '/assets/intl' // default
   }
 });
+```
+
+### Disabling
+```js
+// config/environment.js
+module.exports = function() {
+  return {
+    intl: {
+      disablePolyfill: true
+    }
+  };
+};
 ```
 
 ## Polyfill.io
