@@ -24,10 +24,22 @@ product: '{name} will cost {price, number, USD}'
 ```
 
 ```js
+// usually defined in app/format.js, and is implied.
+// however, you have the ability to explicitly pass a format hash
+const formats = {
+  number: {
+    USD: { style: 'currency', currency: 'USD' },
+    currency: {
+      style: 'currency',
+      minimumFractionDigits: 2
+    }
+  }
+};
+
 this.get('intl').t('product', {
   product: 'watch',
   price: 300
-});
+}, formats);
 ```
 
 **formatMessage** _(translation, optionalOptions, optionalFormats)_
