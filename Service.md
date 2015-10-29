@@ -3,7 +3,7 @@ ember-intl ships with a service which exposes an API to programmatically interfa
 ## How to inject service
 
 ```js
-export default Ember.Component.extend({
+Ember.Object.extend({
   intl: Ember.inject.service()
 });
 ```
