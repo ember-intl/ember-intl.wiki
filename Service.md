@@ -73,3 +73,19 @@ Documentation missing
 **setLocale** _(localeName)_
 
 Documentation missing
+
+**exists** _(translationKey)_
+
+Documentation missing
+
+**addTranslation** _(locale, key, value)_
+
+Documentation missing
+
+**addTranslations** _(locale, hahs)_
+
+Documentation missing
+
+**findTranslationByKey** _(translationKey, optionalLocale)_
+
+Documentation missing
