@@ -8,7 +8,8 @@ Ember.Object.extend({
 });
 ```
 
-Access the service from within an Ember Object through the `get` accessor: `this.get('intl')`
+Access the service from within the instance via: `this.get('intl')`
+
 ## Properties
 
 **locale** _readOnly_
