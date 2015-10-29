@@ -56,14 +56,20 @@ this.get('intl').formatMessage('{name} will cost {price, number, USD}', {
 
 **formatHtmlMessage** _(value, optionalOptions, optionalFormats)_
 
+Documentation missing
 
 **formatNumber** _(value, optionalOptions)_
 
+Documentation missing
 
 **formatDate** _(value, optionalOptions)_
 
+Documentation missing
 
 **formatTime** _(value, optionalOptions)_
 
+Documentation missing
 
 **setLocale** _(localeName)_
+
+Documentation missing
