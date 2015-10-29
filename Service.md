@@ -45,6 +45,14 @@ this.get('intl').t('product', {
 
 **formatMessage** _(translation, optionalOptions, optionalFormats)_
 
+`formatMessage` formats a translation string. Unlike the `t` method, it accepts a translation string instead of a translation key.
+
+```js
+this.get('intl').formatMessage('{name} will cost {price, number, USD}', {
+  product: 'watch',
+  price: 300
+});
+```
 
 **formatHtmlMessage** _(value, optionalOptions, optionalFormats)_
 
