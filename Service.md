@@ -70,13 +70,13 @@ Documentation missing
 
 Documentation missing
 
-**setLocale** _(localeName:String)_
-
-Documentation missing
-
 **exists** _(optionalLocale:String, translationKey:String)_
 
 Returns a boolean indicating whether the translation exists.  The first argument, locale, is optional.  If omitted, the current locale is used in it's place.
+
+**setLocale** _(localeName:String)_
+
+Setter for setting the application's active locale.  Setting this value will trigger a rerender of all helpers that do not specify a locale as an attribute.
 
 **addTranslation** _(locale:String, key:String, value:String)_
 
