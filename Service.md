@@ -15,7 +15,7 @@ The current locale associated with the application.  To set this property, use t
 
 ## Methods
 
-**t** _(translationKey, optionalOptions, optionalFormats)_
+**t** _(translationKey:String, optionalOptions:Object, optionalFormats:Object)_
 
 Unlike `formatMessage`, the `t` method accepts a translation key instead of a translation string.  This method returns a translated string.  To provide values to the dynamic segment of the translation, pass an object hash.
 
@@ -43,7 +43,7 @@ this.get('intl').t('product', {
 }, formats);
 ```
 
-**formatMessage** _(translation, optionalOptions, optionalFormats)_
+**formatMessage** _(translation:String, optionalOptions:Object, optionalFormats:Object)_
 
 `formatMessage` formats a translation string. Unlike the `t` method, it accepts a translation string instead of a translation key.
 
@@ -54,38 +54,38 @@ this.get('intl').formatMessage('{name} will cost {price, number, USD}', {
 });
 ```
 
-**formatHtmlMessage** _(value, optionalOptions, optionalFormats)_
+**formatHtmlMessage** _(value:String, optionalOptions:Object, optionalFormats:Object)_
 
 Documentation missing
 
-**formatNumber** _(value, optionalOptions)_
+**formatNumber** _(value:Number, optionalOptions:Object)_
 
 Documentation missing
 
-**formatDate** _(value, optionalOptions)_
+**formatDate** _(value:Date/Number/String, optionalOptions:Object)_
 
 Documentation missing
 
-**formatTime** _(value, optionalOptions)_
+**formatTime** _(value:Date/Number/String, optionalOptions:Object)_
 
 Documentation missing
 
-**setLocale** _(localeName)_
+**setLocale** _(localeName:String)_
 
 Documentation missing
 
-**exists** _(translationKey)_
+**exists** _(translationKey:String)_
 
 Documentation missing
 
-**addTranslation** _(locale, key, value)_
+**addTranslation** _(locale:String, key:String, value:String)_
 
 Documentation missing
 
-**addTranslations** _(locale, hahs)_
+**addTranslations** _(locale:String, payload:Object)_
 
 Documentation missing
 
-**findTranslationByKey** _(translationKey, optionalLocale)_
+**findTranslationByKey** _(translationKey:String, optionalLocale:String)_
 
 Documentation missing
