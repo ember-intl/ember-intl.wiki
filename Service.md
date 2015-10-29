@@ -24,8 +24,9 @@ product: '{name} will cost {price, number, USD}'
 ```
 
 ```js
-// usually defined in app/format.js, and is implied.
-// however, you have the ability to explicitly pass a format hash
+// Formats are typically defined in app/format.js and will be used if you omit a formats object.
+// However, you have the ability to explicitly pass a format hash, so this example includes the
+// most complex use of `t`
 const formats = {
   number: {
     USD: { style: 'currency', currency: 'USD' },
