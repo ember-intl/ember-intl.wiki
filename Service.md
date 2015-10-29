@@ -74,9 +74,9 @@ Documentation missing
 
 Documentation missing
 
-**exists** _(translationKey:String)_
+**exists** _(optionalLocale:String, translationKey:String)_
 
-Documentation missing
+Returns a boolean indicating whether the translation exists.  The first argument, locale, is optional.  If omitted, the current locale is used in it's place.
 
 **addTranslation** _(locale:String, key:String, value:String)_
 
