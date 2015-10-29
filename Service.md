@@ -15,16 +15,34 @@ The current locale associated with the application.  To set this property, use t
 
 ## Methods
 
-**t** _(value, options, formats)_
+**t** _(translationKey, optionalOptions, optionalFormats)_
 
-**formatMessage** _(value, options, formats)_
+Unlike `formatMessage`, the `t` method accepts a translation key instead of a translation string.  This method returns a translated string.  To provide values to the dynamic segment of the translation, pass an object hash.
 
-**formatHtmlMessage** _(value, options, formats)_
+```yaml
+product: '{name} will cost {price, number, USD}'
+```
 
-**formatNumber** _(value, options)_
+```js
+this.get('intl').t('product', {
+  product: 'watch',
+  price: 300
+});
+```
 
-**formatDate** _(value, options)_
+**formatMessage** _(translation, optionalOptions, optionalFormats)_
 
-**formatTime** _(value, options)_
+
+**formatHtmlMessage** _(value, optionalOptions, optionalFormats)_
+
+
+**formatNumber** _(value, optionalOptions)_
+
+
+**formatDate** _(value, optionalOptions)_
+
+
+**formatTime** _(value, optionalOptions)_
+
 
 **setLocale** _(localeName)_
