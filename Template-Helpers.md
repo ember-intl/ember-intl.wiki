@@ -1,4 +1,4 @@
-## HTMLBars
+## Translate
 
 ```hbs
 <h2 id="title">{{t 'hello.world'}}</h2>
