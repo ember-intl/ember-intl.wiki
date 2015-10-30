@@ -111,4 +111,8 @@ Documentation missing
 
 **findTranslationByKey** _(translationKey:String, optionalLocale:String)_
 
+```js
+var title = this.get('intl').findTranslationByKey('shared.confirmMessage');
+```
+
 Documentation missing
