@@ -46,6 +46,10 @@ this.get('intl').t('product', {
 }, formats);
 ```
 
+Outputs:
+
+> watch will cost $300
+
 **formatMessage** _(translation:String, optionalOptions:Object, optionalFormats:Object)_
 
 `formatMessage` formats a translation string. Unlike the `t` method, it accepts a translation string instead of a translation key.
@@ -56,6 +60,10 @@ this.get('intl').formatMessage('{name} will cost {price, number, USD}', {
   price: 300
 });
 ```
+
+Outputs:
+
+> watch will cost $300
 
 **formatHtmlMessage** _(value:String, optionalOptions:Object, optionalFormats:Object)_
 
@@ -69,7 +77,7 @@ this.get('intl').formatHtmlMessage('<strong>{firstName}</strong> {lastName}', {
 ```
 
 Outputs:
-**John** \<em\>Doe\</em\>
+> **John** \<em\>Doe\</em\>
 
 Note, the Doe is escaped and does not return markup.
 
