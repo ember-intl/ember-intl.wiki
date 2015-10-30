@@ -59,7 +59,19 @@ this.get('intl').formatMessage('{name} will cost {price, number, USD}', {
 
 **formatHtmlMessage** _(value:String, optionalOptions:Object, optionalFormats:Object)_
 
-Documentation missing
+`formatHtmlMessage` formats a translation string and returns an `Handlebars.SafeString`.  This is useful for rendering translations containing HTML markup.  Since options can contain unsafe markup, all attribute hash values are escaped.
+
+```js
+this.get('intl').formatHtmlMessage('<strong>{firstName}</strong> {lastName}', {
+  firstName: 'John',
+  lastName: '<em>Doe</em>'
+});
+```
+
+Outputs:
+**John** \<em\>Doe\</em\>
+
+Note, the Doe is escaped and does not return markup.
 
 **formatNumber** _(value:Number, optionalOptions:Object)_
 
