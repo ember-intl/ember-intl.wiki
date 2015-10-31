@@ -95,7 +95,12 @@ Documentation missing
 
 **exists** _(translationKey:String, optionalLocale:String)_
 
-Returns a boolean indicating whether the translation exists.  Locale is optional.  If omitted, the current/active locale is used in it's place.
+Returns a boolean indicating whether the translation exists.  Locale is optional.  If omitted, the current/active locale is used in it's place.  This method always returns a Boolean.
+
+```js
+this.get('intl').exists('foo.bar');
+// => true
+```
 
 **setLocale** _(localeName:String)_
 
@@ -116,5 +121,3 @@ Given a translation key, will return the translation for either the active local
 ```js
 var title = this.get('intl').findTranslationByKey('shared.confirmMessage');
 ```
-
-Documentation missing
