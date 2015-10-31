@@ -98,7 +98,7 @@ Documentation missing
 Returns a boolean indicating whether the translation exists.  Locale is optional.  If omitted, the current/active locale is used in it's place.  This method always returns a Boolean.
 
 ```js
-this.get('intl').exists('foo.bar');
+this.get('intl').exists('foo.bar', 'en-us');
 // => true
 ```
 
