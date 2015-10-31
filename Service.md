@@ -111,6 +111,8 @@ Documentation missing
 
 **findTranslationByKey** _(translationKey:String, optionalLocale:String)_
 
+Given a translation key, will return the translation for either the active locale, or the locale specified as the second argument.  If not translation is found, `undefined` is returned.
+
 ```js
 var title = this.get('intl').findTranslationByKey('shared.confirmMessage');
 ```
