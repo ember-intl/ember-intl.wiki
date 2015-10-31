@@ -93,9 +93,9 @@ Documentation missing
 
 Documentation missing
 
-**exists** _(optionalLocale:String, translationKey:String)_
+**exists** _(translationKey:String, optionalLocale:String)_
 
-Returns a boolean indicating whether the translation exists.  The first argument, locale, is optional.  If omitted, the current locale is used in it's place.
+Returns a boolean indicating whether the translation exists.  Locale is optional.  If omitted, the current/active locale is used in it's place.
 
 **setLocale** _(localeName:String)_
 
