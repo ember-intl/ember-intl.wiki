@@ -65,17 +65,17 @@ Intl.js polyfill was recently added to the [Polyfill service][], which is develo
 To use the Intl polyfill thru the [Polyfill service][] just add one script tag in your page before you load or parse your own JavaScript:
 
 ```html
-<script src="https://cdn.polyfill.io/v1/polyfill.min.js?features=Intl.~locale.en"></script>
+<script src="https://cdn.polyfill.io/v2/polyfill.min.js?features=Intl.~locale.en"></script>
 ```
 
 When specifying the `features` to use thru the polyfill service, you have to specify what locale, or locales to load along with the Intl polyfill for the page to function, in the example above we are specifying `Intl.~locale.en`, which means only `en`, but you could do something like this:
 
 ```html
-<script src="https://cdn.polyfill.io/v1/polyfill.min.js?features=Intl.~locale.en-US,Intl.~locale.fr-FR,Intl.~locale.es-ES"></script>
+<script src="https://cdn.polyfill.io/v2/polyfill.min.js?features=Intl.~locale.en-US,Intl.~locale.fr-FR,Intl.~locale.es-ES"></script>
 ```
 
 _note: the example above will load the polyfill with two locale data set, `fr-FR`, `en-US`, and `es-ES`._
 
 This is by far the best option to use the Intl polyfill since it will only load the polyfill code and the corresponding locale data when it is really needed (e.g.: safari will get the code and patch the runtime while chrome will get an empty script tag).
 
-[Polyfill service]: https://cdn.polyfill.io/v1/docs/
+[Polyfill service]: https://cdn.polyfill.io/v2/docs/
