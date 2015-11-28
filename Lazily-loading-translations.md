@@ -1,4 +1,4 @@
-ember-intl uses the translation files, by default, to discover what CLDR data is required to pull into the application.  Since the translations are being pulled from what is assumed to be an API, it's important to inform ember-intl of what locales your application needs to support.
+Manually configure ember-intl with the list of locales the application needs to support.  This is an important step, at build time we use this information to extract CLDR data.
 
 ```js
 // config/environment.js
@@ -9,6 +9,7 @@ module.exports = function(environment) {
       intl: {
         locales: ['en-us', 'es-es', 'fr-fr']
       }
+      // ...
     }
   }
 };
