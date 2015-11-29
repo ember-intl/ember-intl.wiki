@@ -22,7 +22,7 @@ export default Ember.Route.extend({
   beforeModel() {
     const intl = this.get('intl');
 
-    return fetch('/api/translations/en').then((translations) => {
+    return fetch('/custom-api/translations/en').then((translations) => {
       intl.addTranslations('en', translations);
       intl.setLocale('en');
     });
