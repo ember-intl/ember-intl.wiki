@@ -22,9 +22,14 @@ export default Ember.Route.extend({
   beforeModel() {
     const intl = this.get('intl');
 
-    return fetch('/custom-api/translations/en').then((translations) => {
-      intl.addTranslations('en', translations);
-      intl.setLocale('en');
+    return fetch('/custom-api/translations/en-ca,en-us').then((translations) => {
+      Ember.RSVP.all([
+        intl.addTranslations('en-us', translations),
+        intl.addTranslations('en-ca', translations)
+      ]).then(() => {
+        // en-ca is primary, en-us is the fallback
+        intl.setLocale(['en-ca', 'en-us']);
+      });
     });
   }
 });
