@@ -27,7 +27,7 @@ export default Ember.Route.extend({
         intl.addTranslations('en-us', translations['en-ca']),
         intl.addTranslations('en-ca', translations['en-us'])
       ]).then(() => {
-        // en-ca is primary, en-us is the fallback
+        // en-ca is primary, en-us is fallback
         intl.setLocale(['en-ca', 'en-us']);
       });
     });
