@@ -23,7 +23,7 @@ export default Ember.Route.extend({
     const intl = this.get('intl');
 
     return fetch('/custom-api/translations/?loc[0]=en-ca&loc[1]=en-us').then((hash) => {
-      Ember.RSVP.all([
+      return Ember.RSVP.all([
         intl.addTranslations('en-us', hash['en-ca']),
         intl.addTranslations('en-ca', hash['en-us'])
       ]).then(() => {
