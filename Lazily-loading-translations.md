@@ -7,7 +7,7 @@ module.exports = function(environment) {
     ENV: {
       // ...
       intl: {
-        locales: ['en-us', 'en-ca']
+        locales: ['en-us', 'en-ca', 'es-es', 'fr-fr']
       }
       // ...
     }
