@@ -10,7 +10,7 @@ moduleForComponent('x-product', 'XProductComponent', {
   unit: true,
   needs: [
     'service:intl', // required
-    'ember-intl@adapter:-intl-adapter', // required with format-message
+    'ember-intl@adapter:default', // required with format-message
     'ember-intl@formatter:format-message', // optional
     'ember-intl@formatter:format-html-message', // optional
     'ember-intl@formatter:format-date', // optional
