@@ -9,7 +9,9 @@ module.exports = function(environment) {
       intl: {
         locales: ['en-us', 'en-ca', 'es-es', 'fr-fr'],
         // use `publicOnly` if the translations will still be managed by ember-intl
-        // but will not be bundled with the application.
+        // but will not be bundled with the application.  If you are not
+        // using `<project root>/translations` to store your translations, then setting `publicOnly`
+        // is not necessary
         publicOnly: true
       }
       // ...
