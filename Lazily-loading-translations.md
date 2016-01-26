@@ -1,6 +1,8 @@
 ## Writing Translations to `dist`
 
-By default, translations stored in `<project root>` will be bundled into your application.  This is likely not optimal for many use-cases.  If you want more control over which translations are loaded and how they're loaded into your application, set `publicOnly` to `true`.  At build time, translations will be written to the `dist` output path instead of bundled inside of `app.js`.  For an example of how to load these translations at runtime, continue reading the section below.
+By default, translations stored in `<project root>` will be bundled into your application.  This is likely not optimal for many use-cases.  If you want more control over which translations are loaded and how they're loaded into your application, set `publicOnly` to `true`.
+
+At build time, translations will be written to the `dist` output path instead of bundled inside of `app.js`.  For an example of how to load these translations at runtime, continue reading the section below.
 
 ```js
 // config/environment.js
