@@ -6,7 +6,7 @@ At build time, translations will be written to the `dist` output path instead of
 
 ```js
 // config/environment.js
-module.exports = function(environment) {
+module.exports = function() {
   return {
     ENV: {
       intl: {
@@ -23,7 +23,7 @@ Manually configure ember-intl with the list of locales the application needs to 
 
 ```js
 // config/environment.js
-module.exports = function(environment) {
+module.exports = function() {
   return {
     ENV: {
       intl: {
