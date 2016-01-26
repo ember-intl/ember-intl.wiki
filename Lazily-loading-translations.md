@@ -7,7 +7,10 @@ module.exports = function(environment) {
     ENV: {
       // ...
       intl: {
-        locales: ['en-us', 'en-ca', 'es-es', 'fr-fr']
+        locales: ['en-us', 'en-ca', 'es-es', 'fr-fr'],
+        // use `publicOnly` if the translations will still be managed by ember-intl
+        // but will not be bundled with the application.
+        publicOnly: true
       }
       // ...
     }
