@@ -43,8 +43,8 @@ export default Ember.Route.extend({
 
     return fetch('/custom-api/translations/?loc[0]=en-ca&loc[1]=en-us').then((hash) => {
       return Ember.RSVP.all([
-        intl.addTranslations('en-us', hash['en-ca']),
-        intl.addTranslations('en-ca', hash['en-us'])
+        intl.addTranslations('en-us', hash['en-us']),
+        intl.addTranslations('en-ca', hash['en-ca'])
       ]).then(() => {
         // en-ca is primary, en-us is fallback
         intl.setLocale(['en-ca', 'en-us']);
