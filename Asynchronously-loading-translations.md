@@ -34,6 +34,8 @@ module.exports = function() {
 };
 ```
 
+### Pushing translations into ember-intl
+
 ```js
 // app/routes/application.js
 export default Ember.Route.extend({
