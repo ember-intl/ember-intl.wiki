@@ -6,6 +6,8 @@
 `timeZone`
 > The time zone to use. The only value implementations must recognize is "UTC"; the default is the runtime's default time zone. Implementations may also recognize the time zone names of the IANA time zone database, such as "Asia/Shanghai", "Asia/Kolkata", "America/New_York".
 
+*NOTE* The IntlJS polyfill does not have full support for `timeZone` https://github.com/andyearnshaw/Intl.js/issues/19
+
 `hour12`
 > Whether to use 12-hour time (as opposed to 24-hour time). Possible values are true and false; the default is locale dependent.
 
