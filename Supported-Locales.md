@@ -550,4 +550,4 @@
 * zh-hant
 * zh-hant-hk
 * zh-hant-mo
-* zu* 
+* zu
