@@ -21,7 +21,7 @@ Full list: https://github.com/yahoo/formatjs-extract-cldr-data/tree/master/data/
 
 ### Cherry pick CLDR modules
 
-At build time, we copy roughly 700 files, totaling 18mb, to the asset folder.  Don't worry, this does not add weight to your app or vendor files.  The only penalty you incur is at build time with the ember-cli build pipeline.  Since most applications have a list of locales they target, you can specify the locales in `config/environment.js` to optimize only copying the files needed.
+At build time, we copy roughly 700 files, totaling 18mb, to the asset folder.  Don't worry, this does not add weight to your app or vendor files.  The only penalty you incur is at build time with the ember-cli build pipeline.  Since most applications support only a subset of the locales we support, you can specify the locales in `config/environment.js` to optimize only copying the files needed.
 
 ```js
 module.exports = function() {
