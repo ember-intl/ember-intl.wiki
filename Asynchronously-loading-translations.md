@@ -5,14 +5,10 @@ By default, translations stored in `<project root>/translations` will be bundled
 At build time, translations will be now written to the `dist` output path instead of bundled within `app.js`.  For an example of how to load these translations at runtime, continue reading the section below.
 
 ```js
-// config/environment.js
+// config/ember-intl.js
 module.exports = function() {
   return {
-    ENV: {
-      intl: {
-        publicOnly: true
-      }
-    }
+    publicOnly: true
   }
 };
 ```
@@ -22,14 +18,10 @@ module.exports = function() {
 Manually configure ember-intl with the list of locales the application needs to support.  This is an important step, since at build time we use this information to specific CLDR data for each locale.  NOTE: If the translations are managed by ember-intl, i.e. stored in `/translations`, this step is not needed.
 
 ```js
-// config/environment.js
+// config/ember-intl.js
 module.exports = function() {
   return {
-    ENV: {
-      intl: {
-        locales: ['en-us', 'en-ca', 'es-es', 'fr-fr']
-      }
-    }
+    locales: ['en-us', 'en-ca', 'es-es', 'fr-fr']
   }
 };
 ```
