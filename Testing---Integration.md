@@ -12,7 +12,7 @@ moduleForComponent('x-product', 'XProductComponent', {
   setup() {
     // manually invoke the ember-intl initializer
     instanceInitializer.initialize(this);
-    const intl = this.container.lookup('service:intl');
+    let intl = this.container.lookup('service:intl');
     intl.setLocale('en-us');
   }
 });
