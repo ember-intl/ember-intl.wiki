@@ -6,10 +6,10 @@ Ember Intl automatically pushes the [Intl.js polyfill][] to your `/assets` folde
 Add the following tags to your index.html, or any mechanism in which you serve your your application payload.  Note: these script tags should be set above the application's script tag.
 
 ```html
-<script src="assets/intl/intl.min.js"></script>
-<script src="assets/intl/locales/en-us.js"></script>
-<script src="assets/intl/locales/fr-fr.js"></script>
-<script src="assets/intl/locales/es-es.js"></script>
+<script src="{{rootURL}}assets/intl/intl.min.js"></script>
+<script src="{{rootURL}}assets/intl/locales/en-us.js"></script>
+<script src="{{rootURL}}assets/intl/locales/fr-fr.js"></script>
+<script src="{{rootURL}}assets/intl/locales/es-es.js"></script>
 <!--
 You can view the full list of CLDR locales which can be accessed from the `/assets/intl` folder
 of your application.  The CLDRs are automatically placed there at build time.  Typically this folder
