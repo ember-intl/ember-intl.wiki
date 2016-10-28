@@ -5,6 +5,9 @@
 <h2 id="title">{{t 'hello.world'}}</h2>
 ```
 
+# Service API
+Read more about using the Service API at [/wiki/Service-API](https://github.com/jasonmit/ember-intl/wiki/Service-API)
+
 ### HTML Element Attributes
 
 ```hbs
