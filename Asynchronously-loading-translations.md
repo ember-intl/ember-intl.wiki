@@ -1,1 +1,1 @@
-https://github.com/jasonmit/ember-intl/blob/master/docs/asynchronously-loading-translations.md
+[master/docs/asynchronously-loading-translations.md](https://github.com/jasonmit/ember-intl/blob/master/docs/asynchronously-loading-translations.md)
